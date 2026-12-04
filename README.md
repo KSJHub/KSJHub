@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="./assets/ksj-hub.png" width="190" alt="KSJ Hub blue and silver diamond monogram">
+  <img src="./assets/ksj-hub-hero.webp" width="960" alt="KSJ Hub: GitHub project showcase, home of Goliath">
 </p>
 
 <h1 align="center">KSJ Hub</h1>
 
 <p align="center"><strong>Discord platforms · Creator tools · Community projects</strong></p>
 
-<p align="center"><a href="https://ksjdigital.co.uk/">Explore KSJ Digital</a> &nbsp;·&nbsp; <a href="https://discord.gg/uy9x32akZ6">Join the Discord</a></p>
+<p align="center"><strong><a href="#featured-project--goliath">Goliath</a> &nbsp;·&nbsp; <a href="https://ksjdigital.co.uk/">KSJ Digital website</a> &nbsp;·&nbsp; <a href="https://discord.gg/uy9x32akZ6">Join Discord</a></strong></p>
 
 ---
 
