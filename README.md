@@ -12,13 +12,18 @@
 
 ## Featured project · Goliath
 
-> A Discord platform for the people who run communities.
+<img src="./assets/goliath-feature.svg" width="960" alt="">
 
-Goliath brings server setup, member onboarding and day-to-day management together in a Discord bot and web dashboard.
+**One Discord bot and dashboard, from first setup to day-to-day management.**
 
-- **Set up a server:** Save permission presets and reuse them rather than rebuilding the same setup.
-- **Welcome and verify members:** Give new members a clear path from joining to getting verified.
-- **Run the community:** Manage the bot and server tools from one dashboard.
+**01 · Set up the server**  
+Build a permission preset, reuse it and preview what changes before you apply it.
+
+**02 · Welcome and verify members**  
+Design the verification panel, make the next step clear, and grant the configured roles once verification succeeds.
+
+**03 · Run the community**  
+Manage modules, announcements and activity logs from one place instead of jumping between commands and channels.
 
 ## Beyond Goliath
 
